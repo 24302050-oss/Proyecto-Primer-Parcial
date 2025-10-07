@@ -1,0 +1,96 @@
+body {
+  font-family: Arial;
+  background-color: #f0fff0;
+
+}
+
+*{
+    box-sizing: border-box;
+}
+
+.menu {
+  border-radius: 5px;
+   box-shadow: 5px 5px 5px rgb(225, 225, 225);;
+  background-color: #b4dcb4;
+  padding: 10px;
+  overflow: hidden; /* asegura que todo quede dentro */
+}
+
+.menu h1 {
+  float: left; /* título a la izquierda */
+  margin: 0;
+  font-size: 36px;
+  color: #1c1c1c;
+  font-family: "Delius", cursive;
+  margin-left: 50px;   /* Margen en la parte izquierda */
+   text-shadow: 5px 5px 5px grey;
+
+}
+
+.menu nav {
+  float: right; /* menú a la derecha */
+  margin-right: 20px;   /* Margen en la parte izquierda */
+
+}
+
+.menu nav a {
+  text-decoration: none;
+  color: green;
+  margin-left: 15px;
+  font-family: "Red Hat Text", sans-serif;
+}
+#inicio:hover {
+  background-color: #3d61a9;   /* Verde más oscuro */
+  transform: scale(1.03);      /* (opcional) se agranda un poquito */
+  transition: 0.3s;            /* Suaviza el cambio */
+}
+#reg:hover {
+  background-color: #909191;   /* Verde más oscuro */
+  transform: scale(1.03);      /* (opcional) se agranda un poquito */
+  transition: 0.3s;            /* Suaviza el cambio */
+}
+
+p {
+  width: 60%;
+  margin: auto;
+  line-height: 1.5;
+}
+#inicio{
+   background-color: #98C2F9; /* Color de fondo */
+  color: rgb(0, 0, 0); /* Color de texto */
+  padding: 10px 20px; /* Relleno interno */
+  border: none; /*Sin borde*/
+  border-radius: 5px; /* Bordes redondeados */
+  text-decoration: none; /*Sin subrayado */
+  display: inline-block; /* Para que funcione el padding */
+  font-size: 16px;
+  margin: 8px 10px;
+  cursor: pointer; /* Cursor de mano al pasar por encima */
+ box-shadow: 5px 5px 5px rgb(190, 190, 190); /* Sombreado */
+}
+#reg{
+   background-color: #DFDFDF; 
+  color: rgb(0, 0, 0);
+  padding: 10px 20px; 
+  border: none; 
+  border-radius: 5px; 
+  text-decoration: none;
+  display: inline-block; 
+  font-size: 16px;
+  margin: 8px 10px;
+  cursor: pointer; 
+ box-shadow: 5px 5px 5px rgb(190, 190, 190); /* Sombreado */
+}
+#frase{
+    margin: 50px 300px;
+    font-family: "Lexend", sans-serif;
+    font-size: 50px;
+}
+.bien{
+ font-family: "Lexend", sans-serif;
+}   
+img{
+    float: right; 
+     margin: 30px 300px;
+     width: 400px;
+}

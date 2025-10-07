@@ -1,0 +1,102 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+}
+
+/* Encabezado */
+.encabezado {
+  background-color: #a8d5a8;
+  padding: 15px;
+  text-align: center;
+  border-radius: 5px;
+   box-shadow: 5px 5px 5px rgb(225, 225, 225);
+}
+h2{
+  font-family: "Lexend", sans-serif;
+  font-style: italic;
+    font-size: 35px;
+    text-align: left;
+   margin-left: 300px;
+   margin-top: 50px;
+}
+.encabezado h1 {
+  margin: 0;
+  color: #111;
+  font-family: "Lexend", sans-serif;
+
+}
+/* Menú lateral */
+.menu-lateral {
+  width: 180px;
+  background-color: #6d9dc5;
+  height: 100vh;
+  padding-top: 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+.menu-lateral ul {
+  list-style: none;
+  padding: 0;
+}
+
+.menu-lateral li {
+  margin: 10px 0;
+}
+
+.menu-lateral a {
+ font-family: "Red Hat Text", sans-serif;
+  display: block;
+  color: white;
+  padding: 10px;
+  text-decoration: none;
+}
+
+/* Contenido principal */
+.contenido {
+  margin-left: 200px; /* espacio para el menú */
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Cajas blancas */
+.caja {
+  margin: 20px;
+  background-color: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+  flex: 1;
+}
+
+.caja p {
+  font-family: "Red Hat Text", sans-serif;
+  text-align: center;
+  margin-bottom: 10px;
+}
+label{
+    font-family: "Red Hat Text", sans-serif;
+
+}
+table, th, td {
+    font-family: "Red Hat Text", sans-serif;
+    border: 2px solid white;
+    border-collapse: collapse;
+}
+table{
+margin: 100px;
+}
+th{
+      background-color: rgb(126, 164, 195)
+}
+td{
+  width: 300px; /* O un valor en píxeles, como 500px */
+  height: 100px; /* O un valor en píxeles */
+}
+tr{
+    background-color: rgb(157, 193, 223);
+    text-align: center;
+}

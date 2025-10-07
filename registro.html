@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Registro de Hábitos</title>
+  <link rel="stylesheet" href="css/registro.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=Delius&family=Lexend:wght@100..900&family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Encabezado -->
+  <div class="encabezado">
+    <h1>Registro de Hábitos</h1>
+  </div>
+
+  <!-- Contenedor general -->
+  <div class="contenedor">
+
+    <!-- Menú lateral -->
+    <div class="menu-lateral">
+      <nav>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="registro.html" class="activo">Registro</a></li>
+          <li><a href="progreso.html">Progreso</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- Contenido principal -->
+    <div class="contenido">
+      
+      <!-- Caja formulario -->
+      <div class="caja">
+        <h2>Registrar nuevo hábito</h2>
+        <form>
+          <label for="habito">Hábito:</label>
+          <input type="text" id="habito" placeholder="Ej. Beber agua">
+
+          <label for="fecha">Fecha:</label>
+          <input type="date" id="fecha">
+
+          <label for="estado">Estado:</label>
+          <select id="estado">
+            <option>Seleccionar...</option>
+            <option>Completado</option>
+            <option>Pendiente</option>
+          </select>
+
+          <button type="submit">Agregar Hábito</button>
+        </form>
+      </div>
+
+      <!-- Caja tabla -->
+      <div class="caja">
+        <h2>Hábitos registrados</h2>
+        <table border="1">
+          <tr>
+            <th>Hábito</th>
+            <th>Fecha</th>
+            <th>Estado</th>
+          </tr>
+          <tr>
+            <td>Beber 2 litros de agua</td>
+            <td>2025-10-03</td>
+            <td>Completado</td>
+          </tr>
+          <tr>
+            <td>Caminar 30 minutos</td>
+            <td>2025-10-03</td>
+            <td>Pendiente</td>
+          </tr>
+        </table>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>
